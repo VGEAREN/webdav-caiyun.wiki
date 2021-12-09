@@ -1,5 +1,3 @@
-# Qnap威联通挂载和彩云
-
 通过Container Station部署Docker项目，然后再通过文件总管挂载。
 
 
