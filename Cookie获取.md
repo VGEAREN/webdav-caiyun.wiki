@@ -5,7 +5,5 @@ Edge或者Chrome F12打开开发者工具:
 
 | 参数           | 对应Cookie               |
 | -------------- | ------------------------ |
-| CAIYUN_ACCOUNT | ORCHES-C-ACCOUNT         |
-| CAIYUN_TOKEN   | ORCHES-C-TOKEN           |
-| CAIYUN_ENCRYPT | ORCHES-I-ACCOUNT-ENCRYPT |
+| CAIYUN_ACCOUNT | authorization         |
 | CAIYUN_TEL     | 注册号码                 |
